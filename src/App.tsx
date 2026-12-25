@@ -3,6 +3,7 @@ import { useCallback, useState } from 'react'
 import { BackToTop } from '@/components/common'
 import { Contact } from '@/components/Contact'
 import { Experience } from '@/components/Experience'
+import { Footer } from '@/components/Footer'
 import { Header } from '@/components/Header'
 import { Hero } from '@/components/Hero'
 import { Services } from '@/components/Services'
@@ -28,6 +29,7 @@ export default function App() {
         <Experience />
         <Contact />
       </main>
+      <Footer />
       <BackToTop onActivate={closeMenu} />
     </LazyMotion>
   )

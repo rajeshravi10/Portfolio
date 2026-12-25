@@ -26,7 +26,7 @@ export const skillGroups: readonly SkillGroup[] = [
     label: 'API and auth',
     skills: [
       'AI response streaming (SSE)', 'REST API integration', 'Axios interceptors', 'JWT', 'OAuth 2.0 / OIDC',
-      'Keycloak SSO, PKCE', 'Postman',
+      'Keycloak SSO, PKCE', 'Postman', 'Chatbot / chat UI integration',
     ],
   },
   {

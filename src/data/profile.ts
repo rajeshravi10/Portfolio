@@ -15,7 +15,7 @@ export const hero = {
   availability: 'Available for freelance projects · Bangalore, India',
   title: { before: 'I build fast, ', highlight: 'interactive web apps', after: ' that your users enjoy.' },
   intro:
-    "I'm Rajeshkumar R, a React.js and frontend engineer with 8+ years of experience in React, TypeScript, dashboards, real-time features and secure sign-in.",
+    "I'm Rajeshkumar R, a React.js and frontend engineer with 8+ years of experience in React, TypeScript, dashboards, real-time features, chatbot integration and secure sign-in.",
 } as const
 
 export const contact = {

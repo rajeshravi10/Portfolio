@@ -1,5 +1,6 @@
 import aiRealtime from '@/assets/services/cover-ai-realtime.webp'
 import apiState from '@/assets/services/cover-api-state.webp'
+import chatbot from '@/assets/services/cover-chatbot.webp'
 import comboAiDashboard from '@/assets/services/cover-combo-ai-dashboard.webp'
 import comboFigmaDashboard from '@/assets/services/cover-combo-figma-dashboard.webp'
 import comboHealthCheck from '@/assets/services/cover-combo-health-check.webp'
@@ -58,6 +59,12 @@ export const serviceGroups: readonly ServiceGroup[] = [
         text: 'Streamed AI responses and live progress with Server-Sent Events.',
         image: aiRealtime,
         alt: 'Lines of text still being written, above a progress bar',
+      },
+      {
+        title: 'Chatbot Integration',
+        text: 'A chat window in your web app, connected to your chatbot or AI API.',
+        image: chatbot,
+        alt: 'Chat window with messages and a text box',
       },
       {
         title: 'Secure Sign-in and Roles',

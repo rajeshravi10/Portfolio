@@ -1,0 +1,4 @@
+/* The space below keeps the icons above the fixed back-to-top arrow */
+.footer { padding-bottom: 88px; }
+.links { display: flex; justify-content: flex-end; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.link { box-sizing: border-box; width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%; }
