@@ -1,5 +1,5 @@
 import { ButtonLink, GradientText, Orb } from '@/components/common'
-import { hero } from '@/data/profile'
+import { hero, profile } from '@/data/profile'
 import { classNames } from '@/utils/classNames'
 import styles from './Hero.module.css'
 
@@ -17,6 +17,7 @@ export function Hero() {
         <div className={styles.actions}>
           <ButtonLink variant="primary" href="#contact">Start a project</ButtonLink>
           <ButtonLink variant="secondary" href="#work">See my work</ButtonLink>
+          <ButtonLink variant="secondary" href={profile.resumeUrl} download>Download resume</ButtonLink>
         </div>
       </div>
     </section>

@@ -1,7 +1,8 @@
 # Private contact details
 
-Removed from the live site because freelancing platforms do not allow contact details on linked sites.
-This folder is tracked in Git but ignored by Vercel, so it never reaches the live site.
+**Status: contact details are currently shown on the site.** This folder is a reference copy, for hiding them
+and restoring them again. Freelancing platforms may not allow contact details on linked sites.
+This folder is tracked in Git but ignored by Vercel, so the folder itself is never deployed.
 Anyone who can see the repository can see these details, so keep the repository private.
 Nothing in `src/` may import from here.
 

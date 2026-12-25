@@ -1,3 +1,9 @@
+export const profile = {
+  email: 'rajeshkumarravichandran10@gmail.com',
+  phone: '+91 99439 17988',
+  resumeUrl: '/Rajeshkumar%20R%20Resume%20Frontend.pdf',
+} as const
+
 export const navLinks = [
   { href: '#services', label: 'Services' },
   { href: '#work', label: 'Work' },
@@ -15,7 +21,6 @@ export const hero = {
 export const contact = {
   title: 'Have a project in mind?',
   text: 'Tell me what you need, your timeline and your budget range.',
-  note: 'Found this profile on a freelancing platform? Send me a message there to discuss your project.',
 } as const
 
 export const techStrip: readonly string[] = [
