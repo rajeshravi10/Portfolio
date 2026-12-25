@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { demoSteps } from '../data/projects'
+import { demoSteps } from '@/data/projects'
 
 export interface StreamEvent {
   text: string
