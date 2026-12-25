@@ -10,6 +10,9 @@ One-page portfolio built with React, TypeScript and Vite.
 
 All text lives in `src/data/`. The resume is `public/Rajeshkumar R Resume Frontend.pdf`; keep the file name when you replace it.
 
+The picture shown when the site is shared is `public/link-preview.jpg` (1200 x 1200). Its full address is added at build
+time from Vercel's production domain, or from `SITE_URL` if that is set.
+
 ## Structure
 
     src/

@@ -15,7 +15,7 @@ export const hero = {
   availability: 'Available for freelance projects · Bangalore, India',
   title: { before: 'I build fast, ', highlight: 'interactive web apps', after: ' that your users enjoy.' },
   intro:
-    "I'm Rajeshkumar R, a React.js and frontend engineer with 7+ years of experience in React, TypeScript, dashboards, real-time features and secure sign-in.",
+    "I'm Rajeshkumar R, a React.js and frontend engineer with 8+ years of experience in React, TypeScript, dashboards, real-time features and secure sign-in.",
 } as const
 
 export const contact = {
@@ -34,7 +34,7 @@ export interface Stat {
 }
 
 export const stats: readonly Stat[] = [
-  { value: '7+', label: 'years building web apps' },
+  { value: '8+', label: 'years building web apps' },
   { value: '30%+', label: 'faster load times' },
   { value: '10,000', label: 'jobs per real-time bulk operation' },
   { value: '10,000+', label: 'users on secured access' },
