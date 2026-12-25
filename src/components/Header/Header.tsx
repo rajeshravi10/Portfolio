@@ -34,7 +34,7 @@ export function Header({ menuOpen, setMenuOpen }: HeaderProps) {
             <a key={href} href={href} onClick={closeMenu}>{label}</a>
           ))}
           <ThemeToggle />
-          <ButtonLink variant="contrast" href="#contact" onClick={closeMenu}>Hire me</ButtonLink>
+          <ButtonLink variant="contrast" href="#work" onClick={closeMenu}>View my work</ButtonLink>
         </nav>
       </div>
     </header>
