@@ -14,7 +14,7 @@ All text lives in `src/data/`. The resume is `public/Rajeshkumar R Resume Fronte
 
     src/
       components/
-        common/       shared building blocks: Button, Card, Section, Reveal, Tabs, GradientText, Orb, BackToTop
+        common/       shared building blocks: Avatar, Button, Card, Section, Reveal, Tabs, GradientText, Orb, BackToTop
         Header/       one folder per page section, holding the section,
         Hero/         its own sub-components, their styles and an index.ts
         ...

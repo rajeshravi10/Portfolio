@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { ButtonLink } from '@/components/common'
+import { Avatar, ButtonLink } from '@/components/common'
 import { navLinks } from '@/data/profile'
 import { useScrolled } from '@/hooks/useScrolled'
 import { classNames } from '@/utils/classNames'
@@ -27,7 +27,7 @@ export function Header({ menuOpen, setMenuOpen }: HeaderProps) {
   return (
     <header className={classNames(styles.bar, scrolled && styles.scrolled)}>
       <div className={classNames('wrap', styles.inner)}>
-        <a href="#top" className={styles.logo}>RR<span className={styles.dot}>.</span></a>
+        <a href="#top" className={styles.logo} aria-label="Rajeshkumar R, back to top"><Avatar size={40} alt="" /></a>
         <MenuButton open={menuOpen} controls="nav" onClick={() => setMenuOpen(!menuOpen)} />
         <nav id="nav" className={classNames(styles.nav, menuOpen && styles.open)}>
           {navLinks.map(({ href, label }) => (

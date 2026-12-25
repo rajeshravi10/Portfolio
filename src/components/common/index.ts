@@ -1,3 +1,4 @@
+export { Avatar } from './Avatar/Avatar'
 export { BackToTop } from './BackToTop/BackToTop'
 export { Button, ButtonLink } from './Button/Button'
 export { Card } from './Card/Card'

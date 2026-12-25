@@ -19,8 +19,7 @@
   padding-bottom: 12px;
 }
 
-.logo { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 20px; }
-.dot { color: #0E7490; }
+.logo { border-radius: 50%; }
 
 .nav { display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; align-items: center; }
 

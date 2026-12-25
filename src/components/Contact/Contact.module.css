@@ -4,7 +4,8 @@
   background: var(--cta);
   color: #fff;
   border-radius: 24px;
-  padding: clamp(28px, 6vw, 72px);
+  --panel-padding: clamp(28px, 6vw, 72px);
+  padding: var(--panel-padding);
   display: flex;
   flex-direction: column;
   gap: 20px;
@@ -15,5 +16,23 @@
 .orb { width: 300px; height: 300px; background: #0E7490; right: -60px; top: -80px; opacity: .5; }
 .title { font-size: clamp(30px, 4vw, 48px); position: relative; }
 .text { color: #C9C9D2; max-width: 520px; position: relative; }
-.actions { display: flex; flex-wrap: wrap; gap: 12px; position: relative; }
+.row { display: flex; align-items: center; gap: 12px; position: relative; }
+/* The margin lifts the photo clear of the wide last button on narrow phones */
+.photo { flex-shrink: 0; margin-bottom: 24px; }
+.actions { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; gap: 12px; white-space: nowrap; }
 .details { color: #C9C9D2; position: relative; }
+
+/* Wider screens: a larger photo, centred in the height of the whole panel */
+@media (min-width: 761px) {
+  .row { position: static; }
+  .actions { position: relative; }
+  .photo {
+    position: absolute;
+    top: 50%;
+    right: var(--panel-padding);
+    width: 140px;
+    height: 140px;
+    margin: 0;
+    transform: translateY(-50%);
+  }
+}
