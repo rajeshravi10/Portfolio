@@ -1,0 +1,25 @@
+.light {
+  --bg: #F6F8F7;
+  --surface: #FFFFFF;
+  --text: #0F1F1D;
+  --muted: #50505A;
+  --border: #E6E6E1;
+  --strong: #CFCFC8;
+  --accent: #0F766E;
+  --bar: rgba(246, 248, 247, .92);
+  --cta: #0B2B28;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0B1413;
+  --surface: #12201E;
+  --text: #F2F2F5;
+  --muted: #B4B4C0;
+  --border: #233936;
+  --strong: #44444F;
+  --accent: #5EEAD4;
+  --bar: rgba(11, 20, 19, .90);
+  --cta: #12302C;
+  color-scheme: dark;
+}

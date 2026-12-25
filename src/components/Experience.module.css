@@ -1,0 +1,3 @@
+.list { display: flex; flex-direction: column; gap: 16px; }
+.period { color: var(--accent); font-weight: 600; font-size: 14px; }
+.text { color: var(--muted); }

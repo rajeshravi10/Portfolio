@@ -1,0 +1,2 @@
+.stats { padding-top: 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.value { font-size: 44px; }

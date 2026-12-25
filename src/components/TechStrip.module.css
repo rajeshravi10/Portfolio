@@ -1,0 +1,18 @@
+.strip {
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 18px 0;
+  overflow: hidden;
+  font-family: 'Sora', sans-serif;
+  font-size: 18px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.track { display: flex; gap: 48px; width: max-content; animation: slide 36s linear infinite; }
+.track:hover { animation-play-state: paused; }
+
+@keyframes slide { to { transform: translateX(-50%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .track { animation: none; }
+}

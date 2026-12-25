@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rajeshkumar R | React.js Frontend Developer</title>
+    <meta name="description" content="Rajeshkumar R, a React.js and frontend engineer with 7+ years of experience in React, TypeScript, dashboards, real-time features and secure sign-in. Available for freelance projects." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Rajeshkumar R | React.js Frontend Developer" />
+    <meta property="og:description" content="I build fast, interactive web apps that your users enjoy. Available for freelance projects." />
+    <meta property="og:site_name" content="Rajeshkumar R" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      // Set the theme before first paint: saved choice first, then the system setting.
+      (function () {
+        var saved = null
+        try { saved = localStorage.getItem('theme') } catch (e) {}
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+        document.getElementById('app').className = dark ? 'dark' : 'light'
+      })()
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
