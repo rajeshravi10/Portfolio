@@ -14,7 +14,6 @@ export function Contact() {
         <div className={styles.actions}>
           <ButtonLink variant="light" href={`mailto:${profile.email}`}>Email me</ButtonLink>
           <CopyEmailButton email={profile.email} />
-          <ButtonLink variant="outline" href="#top">Back to top</ButtonLink>
           <ButtonLink variant="outline" href={profile.resumeUrl} download>Download resume</ButtonLink>
         </div>
         <p className={styles.details}>{`${profile.email} · ${profile.phone}`}</p>
