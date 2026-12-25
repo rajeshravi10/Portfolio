@@ -1,1 +1,5 @@
+.cover { display: block; width: 100%; height: auto; margin-bottom: 16px; border-radius: 6px; }
+/* An outline, unlike a border, does not change the image's 4:3 shape */
+:global(.dark) .cover { outline: 1px solid var(--strong); outline-offset: -1px; }
+
 .text { color: var(--muted); }

@@ -14,10 +14,11 @@ All text lives in `src/data/`. The resume is `public/Rajeshkumar R Resume Fronte
 
     src/
       components/
-        common/       shared building blocks: Button, Card, Section, Reveal, GradientText, Orb, BackToTop
+        common/       shared building blocks: Button, Card, Section, Reveal, Tabs, GradientText, Orb, BackToTop
         Header/       one folder per page section, holding the section,
         Hero/         its own sub-components, their styles and an index.ts
         ...
+      assets/         images used by components
       data/           all page text, typed
       hooks/          useTheme, useScrolled, useStreamDemo
       styles/         theme variables and global styles

@@ -1,12 +1,12 @@
-import styles from './SkillTabs.module.css'
+import styles from './Tabs.module.css'
 
-interface SkillTabsProps {
+interface TabsProps {
   labels: readonly string[]
   active: number
   onSelect: (index: number) => void
 }
 
-export function SkillTabs({ labels, active, onSelect }: SkillTabsProps) {
+export function Tabs({ labels, active, onSelect }: TabsProps) {
   return (
     <div className={styles.tabs}>
       {labels.map((label, i) => (

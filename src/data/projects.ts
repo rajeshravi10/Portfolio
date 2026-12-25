@@ -8,7 +8,7 @@ export interface Project {
 
 export const projects: readonly Project[] = [
   {
-    name: 'Pulse',
+    name: 'Pulse, India',
     kind: 'Enterprise workflow, intake and billing platform · Adnet Global',
     points: [
       'Host shell and 5 independently deployable micro-frontends',
