@@ -19,7 +19,7 @@ export const socialLinks: readonly SocialLink[] = [
     ? [{ name: 'LinkedIn', url: 'https://www.linkedin.com/in/rajeshkumarravichandran10/' } as const]
     : []),
   ...(showSocialLinks && showInstagram
-    ? [{ name: 'Instagram', url: 'https://www.instagram.com/ajurajesh/' } as const]
+    ? [{ name: 'Instagram', url: 'https://www.instagram.com/frontendwithrajesh/' } as const]
     : []),
   ...(showSocialLinks && showFacebook
     ? [{ name: 'Facebook', url: 'https://www.facebook.com/aju.rajesh.2025/' } as const]
